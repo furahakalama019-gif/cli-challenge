@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    margin: 100px;
+    padding: 20px;
+    text-decoration-color: white;
+    text-align: center;
+}
+.top-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    text-decoration: underline;
+    border-radius: 5px;
+    position: relative;
+    top: 20px;
+.top-button {
+    color: white; /*This changes the text color to white*/
+    background-color: black; /*This changes the background color to black*/
+    text-decoration: none; /*This removes the underline from the link*/
+    /*Fixed positioning to make it float */
+    positon: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;    
+}
+}
